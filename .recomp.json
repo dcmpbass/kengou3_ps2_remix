@@ -5,11 +5,13 @@
   "project": "kengou3_ps2_remix",
   "status": "exploring",
   "approach": "Recover readable source and compare compiled functions against the original program.",
-  "notes": "Snapshot 2026-12-14: 1,625/6,771 rows marked matched; 51,132/1,443,112 recorded bytes (3.54%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Documentation-only staging; public source or a release is needed for listing.",
+  "notes": "Snapshot 2026-12-14: 1,625/6,771 rows marked matched; 51,132/1,443,112 recorded bytes (3.54%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
   "$schema": "https://recomp.fyi/schema/v1.json",
   "original": {
     "serial": "SLPM-65700",
     "region": "Japan",
     "sha1": "14c54544a0b67c94a02f0398ab1e8e86fd81d184"
-  }
+  },
+  "x-publication-approved": true,
+  "x-disposition": "published"
 }
